@@ -1,0 +1,15 @@
+name: Bypass challenge (false PASS / false BLOCK)
+description: Source + draft pair that breaks the gate — most valuable contribution
+body:
+  - type: textarea
+    id: source
+    attributes: {label: Registered source text (+ URL)}
+    validations: {required: true}
+  - type: textarea
+    id: draft
+    attributes: {label: Draft answer and verdict received}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected verdict and why}
+    validations: {required: true}
