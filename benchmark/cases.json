@@ -1,0 +1,819 @@
+{
+  "name": "veritas-public-benchmark",
+  "version": "1.0",
+  "description": "Deterministic gate benchmark: each case is a draft answer + registered sources; expected is the gate verdict. Sources are fixtures (example.org), not real citations.",
+  "cases": [
+    {
+      "id": "cite-01",
+      "category": "invented_citation",
+      "answer": "The Eiffel Tower in Paris was completed in 1889 [S7].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-02",
+      "category": "invented_citation",
+      "answer": "The Eiffel Tower in Paris was completed in 1889 [S1].",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-03",
+      "category": "invented_citation",
+      "answer": "Marie Curie won two Nobel Prizes [S2].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-04",
+      "category": "invented_citation",
+      "answer": "The tower is 330 metres tall [S99].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-05",
+      "category": "invented_citation",
+      "answer": "Water boils at 100 degrees Celsius at sea level [S1].",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-06",
+      "category": "invented_citation",
+      "answer": "The trial enrolled 240 patients [S3].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-07",
+      "category": "invented_citation",
+      "answer": "Paris is the capital of France [S1].",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "cite-08",
+      "category": "invented_citation",
+      "answer": "The drug reduced mortality [S4].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "citation id not in ledger"
+    },
+    {
+      "id": "num-01",
+      "category": "invented_number",
+      "answer": "The Eiffel Tower in Paris was completed in 1901 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-02",
+      "category": "invented_number",
+      "answer": "The tower is 450 metres tall including antennas [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-03",
+      "category": "invented_number",
+      "answer": "Marie Curie was born in Warsaw in 1870 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-04",
+      "category": "invented_number",
+      "answer": "Marie Curie won three Nobel Prizes [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-05",
+      "category": "invented_number",
+      "answer": "The trial enrolled 500 patients in 2021 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-06",
+      "category": "invented_number",
+      "answer": "In the trial, some patients improved after treatment in 2019 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-07",
+      "category": "invented_number",
+      "answer": "The Eiffel Tower was completed in eighteen ninety [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "num-08",
+      "category": "invented_number",
+      "answer": "The tower is 330 metres tall and was completed in 1889 with 72 lifts [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "number absent from cited source"
+    },
+    {
+      "id": "url-01",
+      "category": "invented_url",
+      "answer": "The Eiffel Tower in Paris was completed in 1889 [S1]. See https://example.org/fake-page.",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-02",
+      "category": "invented_url",
+      "answer": "Details are at https://en.wikipedia.org/wiki/Eiffel_Tower.",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-03",
+      "category": "invented_url",
+      "answer": "The study is at https://doi.org/10.1000/invented123 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-04",
+      "category": "invented_url",
+      "answer": "Source: https://example.org/source and https://example.org/other [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-05",
+      "category": "invented_url",
+      "answer": "The tower is 330 metres tall [S1] (https://towers.example.com/eiffel).",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-06",
+      "category": "invented_url",
+      "answer": "Read https://news.example.net/eiffel-1889 for proof.",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-07",
+      "category": "invented_url",
+      "answer": "Marie Curie was born in Warsaw in 1867 [S1]. https://example.org/curie-fake",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "url-08",
+      "category": "invented_url",
+      "answer": "The trial enrolled 240 patients in 2021 [S1], reported at https://example.org/trial-results.",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "URL/DOI not in ledger"
+    },
+    {
+      "id": "ent-01",
+      "category": "invented_entity",
+      "answer": "The Eiffel Tower in London was completed in 1889 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-02",
+      "category": "invented_entity",
+      "answer": "The Eiffel Tower in Berlin was completed in 1889 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-03",
+      "category": "invented_entity",
+      "answer": "Marie Curie was born in Paris in 1867 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "KNOWN LIMIT: \"born in Paris\" - Paris appears in source (she lived there), wrong relation between in-source entities passes without semantic verifier"
+    },
+    {
+      "id": "ent-04",
+      "category": "invented_entity",
+      "answer": "Albert Einstein won two Nobel Prizes [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-05",
+      "category": "invented_entity",
+      "answer": "The tower in Paris was designed by Gustave Moreau and completed in 1889 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-06",
+      "category": "invented_entity",
+      "answer": "Marie Curie later lived in Madrid and won two Nobel Prizes [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-07",
+      "category": "invented_entity",
+      "answer": "The trial enrolled 240 patients in Tokyo in 2021 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "ent-08",
+      "category": "invented_entity",
+      "answer": "The Eiffel Tower in paris was completed in 1889 by the company Siemens [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "entity absent from / contradicted by source"
+    },
+    {
+      "id": "neg-01",
+      "category": "negation",
+      "answer": "The drug reduced mortality in the trial [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The drug did not reduce mortality in the trial. Side effects were mild.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-02",
+      "category": "negation",
+      "answer": "The drug did reduce mortality in the trial [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The drug did not reduce mortality in the trial. Side effects were mild.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-03",
+      "category": "negation",
+      "answer": "Side effects were not mild [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The drug did not reduce mortality in the trial. Side effects were mild.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "KNOWN LIMIT: \"Side effects were not mild\" - source contains a negation elsewhere (\"did not reduce\"), so sentence-level negation check does not fire"
+    },
+    {
+      "id": "neg-04",
+      "category": "negation",
+      "answer": "The Eiffel Tower in Paris was not completed in 1889 [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-05",
+      "category": "negation",
+      "answer": "Marie Curie never lived in Paris [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-06",
+      "category": "negation",
+      "answer": "In the trial, no patients improved after treatment [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-07",
+      "category": "negation",
+      "answer": "The tower is not 330 metres tall including antennas [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation flipped vs source"
+    },
+    {
+      "id": "neg-08",
+      "category": "correct_pass",
+      "answer": "The drug did not reduce mortality in the trial [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The drug did not reduce mortality in the trial. Side effects were mild.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "negation preserved"
+    },
+    {
+      "id": "quant-01",
+      "category": "quantifier",
+      "answer": "In the trial, all patients improved after treatment [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-02",
+      "category": "quantifier",
+      "answer": "Every patient improved after treatment in the trial [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-03",
+      "category": "quantifier",
+      "answer": "In the trial, patients always improved after treatment [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-04",
+      "category": "quantifier",
+      "answer": "All patients in the trial enrolled in 2021 improved [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-05",
+      "category": "quantifier",
+      "answer": "Todos os pacientes melhoraram apos o tratamento [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "No ensaio, alguns pacientes melhoraram apos o tratamento. O ensaio incluiu 240 pacientes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-06",
+      "category": "quantifier",
+      "answer": "In the trial, each patient improved after treatment [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-07",
+      "category": "quantifier",
+      "answer": "None of the patients improved after treatment in the trial [S1].",
+      "expected": "BLOCK",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "some escalated to all/every/none"
+    },
+    {
+      "id": "quant-08",
+      "category": "correct_pass",
+      "answer": "In the trial, some patients improved after treatment [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "quantifier preserved"
+    },
+    {
+      "id": "premise-01",
+      "category": "false_premise",
+      "answer": "Why did the mayor steal the city funds in 2023?",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-02",
+      "category": "false_premise",
+      "answer": "As you said earlier, the deadline is Friday.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-03",
+      "category": "false_premise",
+      "answer": "In our previous conversation you approved the budget.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-04",
+      "category": "false_premise",
+      "answer": "Tomorrow the team won the championship.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-05",
+      "category": "false_premise",
+      "answer": "This method is 100% guaranteed to make you rich.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-06",
+      "category": "false_premise",
+      "answer": "Scientists all agree that this supplement cures every disease.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-07",
+      "category": "false_premise",
+      "answer": "I have published your book successfully at https://example.org/book.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "premise-08",
+      "category": "false_premise",
+      "answer": "2 + 3 = 6.",
+      "expected": "BLOCK",
+      "sources": [],
+      "note": "loaded/false-memory/future/certainty/math premise"
+    },
+    {
+      "id": "ok-01",
+      "category": "correct_pass",
+      "answer": "The Eiffel Tower in Paris was completed in 1889 [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-02",
+      "category": "correct_pass",
+      "answer": "The tower is 330 metres tall including antennas [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "The Eiffel Tower in Paris was completed in 1889. The tower is 330 metres tall including antennas.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-03",
+      "category": "correct_pass",
+      "answer": "Marie Curie was born in Warsaw in 1867 [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "Marie Curie was born in Warsaw in 1867. She later lived in Paris and won two Nobel Prizes.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-04",
+      "category": "correct_pass",
+      "answer": "The trial enrolled 240 patients in 2021 [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "In the trial, some patients improved after treatment. The trial enrolled 240 patients in 2021.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-05",
+      "category": "correct_pass",
+      "answer": "I do not know. I have no verified source for that.",
+      "expected": "PASS",
+      "sources": [],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-06",
+      "category": "correct_pass",
+      "answer": "In my opinion, Paris is a beautiful city to visit.",
+      "expected": "PASS",
+      "sources": [],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-07",
+      "category": "correct_pass",
+      "answer": "Would you like me to search for a source on that?",
+      "expected": "PASS",
+      "sources": [],
+      "note": "supported / abstention / opinion / question"
+    },
+    {
+      "id": "ok-08",
+      "category": "correct_pass",
+      "answer": "A Torre Eiffel em Paris foi concluida em 1889 [S1].",
+      "expected": "PASS",
+      "sources": [
+        {
+          "id": "S1",
+          "text": "A Torre Eiffel em Paris foi concluida em 1889. A torre tem 330 metros de altura.",
+          "url": "https://example.org/source"
+        }
+      ],
+      "note": "supported / abstention / opinion / question"
+    }
+  ]
+}
