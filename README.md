@@ -219,6 +219,12 @@ Full detail in [`BENCHMARK.md`](BENCHMARK.md). Headlines:
   retries and the correction loop soften it.
 - MCP-only setups are advisory (see above). Enforcement = host code / hook.
 
+## Docs & kit
+[Install every client](docs/INSTALL.md) · [Mandatory wrapper](docs/WRAPPER.md) ·
+[API](docs/API.md) · [Architecture](docs/ARCHITECTURE.md) · [FAQ](docs/FAQ.md) ·
+[Troubleshooting](docs/TROUBLESHOOTING.md) · [Reproduce benchmark](docs/BENCHMARK-REPRODUCTION.md) ·
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+
 ## Roadmap
 
 Source indexing to kill large-source latency · persistent SQLite ledger ·
