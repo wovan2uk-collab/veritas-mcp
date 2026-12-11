@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Veritas — anti-hallucination gate for LLMs"
+message: "If you use Veritas, please cite it."
+type: software
+authors:
+  - name: "Wanderson Oliveira"
+repository-code: "https://github.com/wovan2uk-collab/veritas-mcp"
+license: MIT
+version: 9.1.0

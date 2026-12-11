@@ -1,0 +1,5 @@
+# Veritas
+> Anti-hallucination gate outside the LLM: no factual claim ships without a registered cited source; BLOCK forces search, correction, re-verify; abstention only after search fails. MCP server + Python loop + mandatory wrapper. Zero dependencies, MIT.
+- README: https://github.com/wovan2uk-collab/veritas-mcp
+- Install: docs/INSTALL.md · Wrapper: docs/WRAPPER.md · API: docs/API.md
+- Benchmark: BENCHMARK.md (64/64, 173 tests, honest limits, no 100% claim)

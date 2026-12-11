@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "veritas-gate"
-version = "9.0.0"
+version = "9.1.0"
 description = "Anti-hallucination gate for LLMs: no factual claim ships without a registered, cited source. BLOCK triggers a correction loop, not a dead end."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -16,4 +16,8 @@ keywords = ["llm", "hallucination", "mcp", "guardrails", "citations", "ai-safety
 veritas-mcp = "veritas_mcp_server:stdio"
 
 [tool.setuptools]
-py-modules = ["veritas_gate", "veritas_correction", "veritas_mcp_server"]
+py-modules = ["veritas_gate", "veritas_correction", "veritas_mcp_server", "veritas_wrapper"]
+
+[project.urls]
+Homepage = "https://github.com/wovan2uk-collab/veritas-mcp"
+Issues = "https://github.com/wovan2uk-collab/veritas-mcp/issues"
